@@ -1,6 +1,6 @@
 class Solution {
     public int trap(int[] height) {
-        // we will use a singke loop to find left 
+        // we will use a single loop to find left 
         //and right max we will compare all of them and
         // store to see how much height will store 
         // water cover
