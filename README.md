@@ -7,6 +7,7 @@ in this repo i upload my leetcode ques to record my progress
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/ishant-369/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/ishant-369/LeetCode/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ishant-369/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ishant-369/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0042-trapping-rain-water](https://github.com/ishant-369/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ishant-369/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -16,6 +17,7 @@ in this repo i upload my leetcode ques to record my progress
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/ishant-369/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/ishant-369/LeetCode/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ishant-369/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/ishant-369/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
