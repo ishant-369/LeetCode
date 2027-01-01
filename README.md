@@ -45,6 +45,7 @@ in this repo i upload my leetcode ques to record my progress
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ishant-369/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0278-first-bad-version](https://github.com/ishant-369/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -61,4 +62,8 @@ in this repo i upload my leetcode ques to record my progress
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/ishant-369/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/ishant-369/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
